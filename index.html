@@ -11,6 +11,7 @@
 <meta property="og:description" content="Master Japanese kanji readings using automatic Hepburn romaji-to-hiragana conversion inside example sentences!">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KanjiDrill — JLPT Reading Trainer</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
   <style>
     :root {
       --bg-main: #181a1b;
@@ -68,16 +69,24 @@
       gap: 1rem;
     }
 
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
+   .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
 
     .brand span {
       color: var(--correct);
@@ -645,17 +654,20 @@ nav a:hover {
 <body>
 
   <!-- Header -->
-  <header>
-    <div class="nav-container">
-      <a href="#top" class="brand">漢字<span>Drill</span></a>
-      <nav>
-        <a href="#levels">Levels</a>
-        <a href="#trainer">Trainer</a>
-        <a href="#dictionary">Dictionary</a>
-        <a href="#missed">Missed <span id="navMissedBadge" class="missed-badge">0</span></a>
-      </nav>
-    </div>
-  </header>
+ <header>
+  <div class="nav-container">
+    <a href="#top" class="brand">
+      <img src="favicon.png" alt="" class="brand-icon" />
+      漢字<span>Drill</span>
+    </a>
+    <nav>
+      <a href="#levels">Levels</a>
+      <a href="#trainer">Trainer</a>
+      <a href="#dictionary">Dictionary</a>
+      <a href="#missed">Missed <span id="navMissedBadge" class="missed-badge">0</span></a>
+    </nav>
+  </div>
+</header>
 
   <!-- Hero Banner -->
   <section id="top" class="hero">
